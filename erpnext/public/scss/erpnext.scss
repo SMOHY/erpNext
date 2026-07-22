@@ -626,3 +626,8 @@ body[data-route="pos"] {
 	transform: translateY(-50%);
 	z-index: 1;
 }
+
+// Workspaces: bo gioi han chieu rong (full-width)
+body:not(.full-width) [data-page-route="Workspaces"] .layout-main {
+	max-width: none;
+}

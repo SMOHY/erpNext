@@ -354,6 +354,8 @@ erpnext.PointOfSale.Controller = class {
 
 				checkout: () => this.save_and_checkout(),
 
+				quick_checkout: () => this.quick_checkout(),
+
 				edit_cart: () => this.payment.edit_cart(),
 
 				customer_details_updated: (details) => {
@@ -915,5 +917,40 @@ erpnext.PointOfSale.Controller = class {
 		} else {
 			this.payment.checkout();
 		}
+	}
+
+	// KiotViet-style 1-cham: gan tien mat = tong tien roi submit ngay, bo qua man thanh toan
+	async quick_checkout() {
+		let save_error = false;
+		if (this.frm.is_dirty()) {
+			await this.frm.save(null, null, null, () => (save_error = true));
+		}
+		if (save_error || !this.frm.doc.items || !this.frm.doc.items.length) {
+			if (!this.frm.doc.items || !this.frm.doc.items.length) {
+				frappe.show_alert({ indicator: "orange", message: __("Giỏ hàng đang trống") });
+			}
+			setTimeout(() => this.cart.toggle_checkout_btn(true), 300);
+			return;
+		}
+		const doc = this.frm.doc;
+		const grand_total = cint(frappe.sys_defaults.disable_rounded_total)
+			? doc.grand_total
+			: doc.rounded_total || doc.grand_total;
+		const def = (doc.payments || []).find((p) => p.default) || (doc.payments || [])[0];
+		(doc.payments || []).forEach((p) => frappe.model.set_value(p.doctype, p.name, "amount", 0));
+		if (def) {
+			await frappe.model.set_value(def.doctype, def.name, "amount", grand_total);
+		}
+		this.frm
+			.savesubmit()
+			.then((r) => {
+				this.toggle_components(false);
+				this.toggle_submitted_invoice_summary(true);
+				frappe.show_alert({
+					indicator: "green",
+					message: __("POS invoice {0} created successfully", [r.doc.name]),
+				});
+			})
+			.catch(() => setTimeout(() => this.cart.toggle_checkout_btn(true), 300));
 	}
 };

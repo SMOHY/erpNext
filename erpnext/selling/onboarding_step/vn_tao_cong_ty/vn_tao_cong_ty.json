@@ -1,0 +1,21 @@
+{
+ "action": "Go to Page",
+ "action_label": "Thiết lập Công ty",
+ "creation": "2026-06-15 09:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Onboarding Step",
+ "idx": 1,
+ "is_complete": 0,
+ "is_single": 0,
+ "is_skipped": 0,
+ "modified": "2026-06-15 09:00:00.000000",
+ "modified_by": "Administrator",
+ "name": "VN Tạo Công ty",
+ "owner": "Administrator",
+ "path": "company",
+ "reference_document": "Company",
+ "show_form_tour": 0,
+ "show_full_form": 0,
+ "title": "Tạo Công ty của bạn",
+ "validate_action": 1
+}

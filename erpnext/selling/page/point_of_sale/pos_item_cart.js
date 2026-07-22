@@ -106,6 +106,7 @@ erpnext.PointOfSale.ItemCart = class {
 				<div>0.00</div>
 			</div>
 			<div class="checkout-btn">${__("Checkout")}</div>
+			<div class="quick-checkout-btn">${__("Thanh toán nhanh (Tiền mặt)")}</div>
 			<div class="edit-cart-btn">${__("Edit Cart")}</div>`
 		);
 
@@ -197,6 +198,10 @@ erpnext.PointOfSale.ItemCart = class {
 			me.disable_customer_selection();
 
 			me.allow_discount_change && me.$add_discount_elem.removeClass("d-none");
+		});
+
+		this.$component.on("click", ".quick-checkout-btn", async function () {
+			me.events.quick_checkout && (await me.events.quick_checkout());
 		});
 
 		this.$totals_section.on("click", ".edit-cart-btn", () => {

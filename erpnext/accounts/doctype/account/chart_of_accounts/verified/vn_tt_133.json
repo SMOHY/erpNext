@@ -1,0 +1,201 @@
+{
+    "country_code": "vn",
+    "name": "Việt Nam - Hệ thống tài khoản theo Thông tư 133/2016/TT-BTC",
+    "tree": {
+        "TÀI SẢN": {
+            "Tiền và các khoản tương đương tiền": {
+                "Tiền mặt": {
+                    "account_number": "111",
+                    "account_type": "Cash"
+                },
+                "Tiền gửi ngân hàng": {
+                    "account_number": "112",
+                    "account_type": "Bank"
+                }
+            },
+            "Các khoản phải thu": {
+                "Phải thu của khách hàng": {
+                    "account_number": "131",
+                    "account_type": "Receivable"
+                },
+                "Thuế GTGT được khấu trừ": {
+                    "account_number": "133",
+                    "account_type": "Tax"
+                },
+                "Phải thu khác": {
+                    "account_number": "138",
+                    "account_type": "Receivable"
+                },
+                "Tạm ứng": {
+                    "account_number": "141"
+                }
+            },
+            "Hàng tồn kho": {
+                "Nguyên liệu, vật liệu": {
+                    "account_number": "152",
+                    "account_type": "Stock"
+                },
+                "Công cụ, dụng cụ": {
+                    "account_number": "153",
+                    "account_type": "Stock"
+                },
+                "Chi phí sản xuất, kinh doanh dở dang": {
+                    "account_number": "154",
+                    "account_type": "Stock"
+                },
+                "Thành phẩm": {
+                    "account_number": "155",
+                    "account_type": "Stock"
+                },
+                "Hàng hóa": {
+                    "account_number": "156",
+                    "account_type": "Stock"
+                },
+                "Kho điều chỉnh tồn kho": {
+                    "Điều chỉnh hàng tồn kho": {
+                        "account_type": "Stock Adjustment"
+                    }
+                }
+            },
+            "Tài sản cố định": {
+                "Tài sản cố định": {
+                    "account_number": "211",
+                    "account_type": "Fixed Asset"
+                },
+                "Hao mòn tài sản cố định": {
+                    "account_number": "214",
+                    "account_type": "Accumulated Depreciation"
+                },
+                "Xây dựng cơ bản dở dang": {
+                    "account_number": "241",
+                    "account_type": "Capital Work in Progress"
+                }
+            },
+            "root_type": "Asset"
+        },
+        "NỢ PHẢI TRẢ": {
+            "Phải trả người bán": {
+                "account_number": "331",
+                "account_type": "Payable"
+            },
+            "Thuế và các khoản phải nộp Nhà nước": {
+                "account_number": "333",
+                "account_type": "Tax",
+                "is_group": 1,
+                "Thuế GTGT phải nộp": {
+                    "account_number": "3331",
+                    "account_type": "Tax"
+                },
+                "Thuế thu nhập doanh nghiệp": {
+                    "account_number": "3334",
+                    "account_type": "Tax"
+                },
+                "Thuế thu nhập cá nhân": {
+                    "account_number": "3335",
+                    "account_type": "Tax"
+                },
+                "Các loại thuế khác": {
+                    "account_number": "3338",
+                    "account_type": "Tax"
+                }
+            },
+            "Phải trả người lao động": {
+                "account_number": "334",
+                "account_type": "Payable"
+            },
+            "Chi phí phải trả": {
+                "account_number": "335"
+            },
+            "Phải trả, phải nộp khác": {
+                "account_number": "338",
+                "account_type": "Payable"
+            },
+            "Hàng mua đang đi đường, nhận chưa có hóa đơn": {
+                "Hàng nhận chưa có hóa đơn": {
+                    "account_type": "Stock Received But Not Billed"
+                }
+            },
+            "Vay và nợ thuê tài chính": {
+                "account_number": "341"
+            },
+            "root_type": "Liability"
+        },
+        "VỐN CHỦ SỞ HỮU": {
+            "Vốn đầu tư của chủ sở hữu": {
+                "account_number": "411",
+                "account_type": "Equity"
+            },
+            "Lợi nhuận sau thuế chưa phân phối": {
+                "account_number": "421",
+                "account_type": "Equity"
+            },
+            "Các quỹ thuộc vốn chủ sở hữu": {
+                "account_number": "418",
+                "account_type": "Equity"
+            },
+            "root_type": "Equity"
+        },
+        "DOANH THU": {
+            "Doanh thu bán hàng và cung cấp dịch vụ": {
+                "account_number": "511",
+                "account_type": "Income Account"
+            },
+            "Doanh thu hoạt động tài chính": {
+                "account_number": "515",
+                "account_type": "Income Account"
+            },
+            "Thu nhập khác": {
+                "account_number": "711",
+                "account_type": "Income Account"
+            },
+            "root_type": "Income"
+        },
+        "CHI PHÍ": {
+            "Các khoản giảm trừ doanh thu": {
+                "account_number": "521",
+                "account_type": "Expense Account"
+            },
+            "Giá vốn hàng bán": {
+                "account_number": "632",
+                "account_type": "Cost of Goods Sold"
+            },
+            "Chi phí tài chính": {
+                "account_number": "635",
+                "account_type": "Expense Account"
+            },
+            "Chi phí quản lý kinh doanh": {
+                "account_number": "642",
+                "account_type": "Expense Account",
+                "is_group": 1,
+                "Chi phí bán hàng": {
+                    "account_number": "6421",
+                    "account_type": "Expense Account"
+                },
+                "Chi phí quản lý doanh nghiệp": {
+                    "account_number": "6422",
+                    "account_type": "Expense Account"
+                }
+            },
+            "Chi phí khác": {
+                "account_number": "811",
+                "account_type": "Expense Account"
+            },
+            "Chi phí thuế thu nhập doanh nghiệp": {
+                "account_number": "821",
+                "account_type": "Expense Account"
+            },
+            "Chi phí mua hàng (chưa phân bổ)": {
+                "Chi phí mua hàng tính vào giá trị hàng tồn kho": {
+                    "account_type": "Expenses Included In Valuation"
+                }
+            },
+            "root_type": "Expense"
+        },
+        "XÁC ĐỊNH KẾT QUẢ KINH DOANH": {
+            "Xác định kết quả kinh doanh": {
+                "account_number": "911"
+            },
+            "root_type": "Expense"
+        }
+    }
+}

@@ -1435,3 +1435,21 @@
 		}
 	}
 }
+
+// Nut "Thanh toan nhanh" kieu KiotViet (1-cham)
+.point-of-sale-app .quick-checkout-btn {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: var(--padding-sm);
+	margin-top: var(--margin-sm);
+	border-radius: var(--border-radius-md);
+	font-size: var(--text-lg);
+	font-weight: 700;
+	cursor: pointer;
+	background-color: var(--green-500);
+	color: #fff;
+}
+.point-of-sale-app .quick-checkout-btn:hover {
+	background-color: var(--green-600);
+}
